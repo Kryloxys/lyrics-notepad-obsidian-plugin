@@ -1,0 +1,1 @@
+# lyrics-notepad-obsidian-plugin
